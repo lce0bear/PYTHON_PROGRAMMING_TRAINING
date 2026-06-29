@@ -1,0 +1,5 @@
+Pass = input("Enter password:")
+Pass=Pass.replace('A','a')
+Pass=Pass.replace('@','#')
+Pass=Pass.replace('1','2')
+print(Pass)
